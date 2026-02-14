@@ -1,0 +1,6 @@
+google-generativeai
+pydantic
+pydantic_core
+python-dotenv
+streamlit
+gtts
